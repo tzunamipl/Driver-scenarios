@@ -1,9 +1,15 @@
 {
-  "format": 2,
+  "format": 3,
   "country": "test",
   "region": "piastowrally2026",
   "id": "2026",
   "name": "Piastow Rally 2026",
+  "meta": {
+    "editedBy": "Kanalizer",
+    "editedAt": "2026-11-30T07:26:33.729Z",
+    "version": "0.9.50",
+    "build": "26.11.29-18.38"
+  },
   "base": {
     "name": "",
     "lat": 51.646712,
@@ -11,13 +17,19 @@
   },
   "itinerary": [
     {
-      "type": "refuel",
+      "type": "service",
+      "services": [
+        "fuel"
+      ],
       "lat": 51.646582,
       "lon": 16.105832,
       "width": 10
     },
     {
-      "type": "tyreFitting",
+      "type": "service",
+      "services": [
+        "tyres"
+      ],
       "lat": 51.646435,
       "lon": 16.105462,
       "width": 10
@@ -29,22 +41,188 @@
       "width": 4
     },
     {
-      "stage": "test/piastowrally2026/sprawiedliwego-01"
+      "stage": "test/piastowrally2026/sprawiedliwego-01",
+      "startTime": "08:35"
     },
     {
       "type": "regroup",
       "lat": 51.653055,
       "lon": 16.108618,
-      "width": 10
+      "width": 10,
+      "liaison": {
+        "key": "07e0e43f",
+        "length": 246,
+        "duration": 34,
+        "points": [
+          [
+            51.651984,
+            16.106059
+          ],
+          [
+            51.652111,
+            16.105785
+          ],
+          [
+            51.653055,
+            16.108618
+          ]
+        ]
+      }
     },
     {
-      "stage": "test/piastowrally2026/kolodzieja-01"
+      "stage": "test/piastowrally2026/kolodzieja-01",
+      "startTime": "08:56",
+      "liaison": {
+        "key": "f92e9ee2",
+        "length": 284,
+        "duration": 29,
+        "points": [
+          [
+            51.653055,
+            16.108618
+          ],
+          [
+            51.65326,
+            16.109591
+          ],
+          [
+            51.65332,
+            16.110718
+          ],
+          [
+            51.653294,
+            16.111125
+          ],
+          [
+            51.65309,
+            16.112386
+          ],
+          [
+            51.65295,
+            16.11231
+          ]
+        ]
+      }
+    },
+    {
+      "type": "service",
+      "services": [
+        "repair"
+      ],
+      "lat": 51.646532,
+      "lon": 16.106291,
+      "width": 4,
+      "liaison": {
+        "key": "cdd35b1b",
+        "length": 669,
+        "duration": 98,
+        "points": [
+          [
+            51.646499,
+            16.112483
+          ],
+          [
+            51.646519,
+            16.111334
+          ],
+          [
+            51.647183,
+            16.105072
+          ],
+          [
+            51.646676,
+            16.104948
+          ],
+          [
+            51.646532,
+            16.106291
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "test/piastowrally2026/sprawiedliwego-01",
+      "startTime": "09:47"
+    },
+    {
+      "stage": "test/piastowrally2026/kolodzieja-01",
+      "startTime": "10:03",
+      "liaison": {
+        "key": "8f404481",
+        "length": 529,
+        "duration": 63,
+        "points": [
+          [
+            51.651984,
+            16.106059
+          ],
+          [
+            51.652111,
+            16.105785
+          ],
+          [
+            51.653099,
+            16.10876
+          ],
+          [
+            51.65326,
+            16.109591
+          ],
+          [
+            51.653313,
+            16.110249
+          ],
+          [
+            51.653294,
+            16.111125
+          ],
+          [
+            51.65309,
+            16.112386
+          ],
+          [
+            51.65295,
+            16.11231
+          ]
+        ]
+      }
     },
     {
       "type": "serviceParkIn",
       "lat": 51.646713,
       "lon": 16.107301,
-      "width": 4
+      "width": 4,
+      "liaison": {
+        "key": "f158428e",
+        "length": 768,
+        "duration": 128,
+        "points": [
+          [
+            51.646499,
+            16.112483
+          ],
+          [
+            51.646519,
+            16.111334
+          ],
+          [
+            51.647183,
+            16.105072
+          ],
+          [
+            51.646676,
+            16.104948
+          ],
+          [
+            51.646434,
+            16.107255
+          ],
+          [
+            51.646713,
+            16.107302
+          ]
+        ]
+      }
     },
     {
       "type": "podium",
