@@ -8,7 +8,7 @@
     "createdBy": "dev_mode",
     "createdAt": "2026-12-13T08:02:15.698Z",
     "editedBy": "dev_mode",
-    "editedAt": "2026-12-13T09:04:18.695Z",
+    "editedAt": "2026-12-13T09:04:24.643Z",
     "version": "0.9.88"
   },
   "points": [
@@ -3749,5 +3749,5 @@
     ]
   },
   "averageKmh": 50,
-  "parkedCars": 4
+  "parkedCars": 7
 }
