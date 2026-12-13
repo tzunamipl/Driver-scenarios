@@ -8,7 +8,7 @@
     "createdBy": "dev_mode",
     "createdAt": "2026-12-13T07:25:31.471Z",
     "editedBy": "dev_mode",
-    "editedAt": "2026-12-13T07:40:25.879Z",
+    "editedAt": "2026-12-13T09:04:49.315Z",
     "version": "0.9.88"
   },
   "points": [
@@ -416,7 +416,7 @@
   "noReverse": true,
   "route": {
     "key": "be3b1572",
-    "length": 64396,
+    "length": 64397,
     "points": [
       [
         49.721455,
@@ -5329,5 +5329,7 @@
         0
       ]
     ]
-  }
+  },
+  "averageKmh": 50,
+  "parkedCars": 8
 }
