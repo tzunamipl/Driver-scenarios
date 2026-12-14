@@ -1,0 +1,56 @@
+{
+  "format": 3,
+  "country": "poland",
+  "region": "rajd-gratow-bielskich",
+  "id": "2020",
+  "name": "rajd-gratow-bielskich-2020",
+  "meta": {
+    "createdBy": "dev_mode",
+    "createdAt": "2026-12-14T15:15:22.917Z",
+    "editedBy": "dev_mode",
+    "editedAt": "2026-12-14T15:15:22.917Z",
+    "version": "0.9.88"
+  },
+  "base": {
+    "name": "",
+    "lat": 49.9003,
+    "lon": 19.009432,
+    "parking": {
+      "lat": 49.900194,
+      "lon": 19.0095,
+      "heading": 337.7
+    }
+  },
+  "itinerary": [
+    {
+      "stage": "poland/rajd-gratow-bielskich/2020",
+      "startTime": "08:10"
+    }
+  ],
+  "areas": [
+    {
+      "surface": "cobblestone",
+      "a": [
+        49.900525,
+        19.009854
+      ],
+      "b": [
+        49.899965,
+        19.009193
+      ],
+      "heading": 337
+    },
+    {
+      "surface": "tarmac",
+      "a": [
+        49.900233,
+        19.009181
+      ],
+      "b": [
+        49.900187,
+        19.009031
+      ],
+      "heading": 337
+    }
+  ]
+}
