@@ -8,7 +8,7 @@
     "createdBy": "dev_mode",
     "createdAt": "2026-12-13T07:43:41.966Z",
     "editedBy": "dev_mode",
-    "editedAt": "2026-12-13T07:43:41.966Z",
+    "editedAt": "2026-12-14T15:45:33.099Z",
     "version": "0.9.88"
   },
   "base": {
@@ -25,6 +25,17 @@
     {
       "stage": "poland/rajd-gratow-bielskich/2026",
       "startTime": "08:15"
+    },
+    {
+      "type": "podium",
+      "lat": 49.561733,
+      "lon": 19.185358,
+      "width": 10,
+      "parking": {
+        "lat": 49.561884,
+        "lon": 19.185354,
+        "heading": 213
+      }
     }
   ],
   "areas": [
