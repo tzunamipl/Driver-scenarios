@@ -8,16 +8,10 @@
     "createdBy": "dev_mode",
     "createdAt": "2026-12-13T07:25:31.471Z",
     "editedBy": "dev_mode",
-    "editedAt": "2026-12-13T09:04:49.315Z",
+    "editedAt": "2026-12-14T15:18:51.088Z",
     "version": "0.9.88"
   },
   "points": [
-    {
-      "type": "timeControl",
-      "lat": 49.72144,
-      "lon": 19.37597,
-      "width": 3
-    },
     {
       "type": "start",
       "lat": 49.721455,
