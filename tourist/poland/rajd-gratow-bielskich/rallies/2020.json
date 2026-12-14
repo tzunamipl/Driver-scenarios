@@ -8,7 +8,7 @@
     "createdBy": "dev_mode",
     "createdAt": "2026-12-14T15:15:22.917Z",
     "editedBy": "dev_mode",
-    "editedAt": "2026-12-14T15:15:22.917Z",
+    "editedAt": "2026-12-14T15:46:32.570Z",
     "version": "0.9.88"
   },
   "base": {
@@ -24,7 +24,20 @@
   "itinerary": [
     {
       "stage": "poland/rajd-gratow-bielskich/2020",
-      "startTime": "08:10"
+      "startTime": "08:15"
+    },
+    {
+      "type": "podium",
+      "lat": 49.718873,
+      "lon": 18.812231,
+      "width": 10,
+      "heading": 233,
+      "snap": false,
+      "parking": {
+        "lat": 49.719096,
+        "lon": 18.812128,
+        "heading": 48.7
+      }
     }
   ],
   "areas": [
