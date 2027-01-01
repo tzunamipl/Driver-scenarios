@@ -8,9 +8,9 @@
     "createdBy": "Kanalizer",
     "createdAt": "2026-11-15T18:13:46.135Z",
     "editedBy": "Kanalizer",
-    "editedAt": "2026-11-15T18:13:46.135Z",
-    "version": "0.9.23",
-    "build": "26.11.15-10.42"
+    "editedAt": "2027-01-01T19:38:19.952Z",
+    "version": "0.10.61",
+    "build": "26.12.26-17.49"
   },
   "startTime": "09:00",
   "base": {
@@ -25,14 +25,20 @@
   },
   "itinerary": [
     {
-      "type": "refuel",
+      "type": "service",
+      "services": [
+        "fuel"
+      ],
       "id": "fuel",
       "lat": -1.495122,
       "lon": 36.762372,
       "width": 4
     },
     {
-      "type": "tyreFitting",
+      "type": "service",
+      "services": [
+        "tyres"
+      ],
       "id": "tyres",
       "lat": -1.495192,
       "lon": 36.762441,
@@ -40,6 +46,11 @@
     },
     {
       "type": "service",
+      "services": [
+        "repair",
+        "fuel",
+        "tyres"
+      ],
       "id": "service",
       "lat": -1.49494,
       "lon": 36.762194,
@@ -4215,15 +4226,14 @@
       }
     },
     {
-      "type": "remoteService",
-      "id": "rsz",
-      "lat": -0.168272,
-      "lon": 36.136033,
-      "width": 10,
+      "type": "serviceParkIn",
+      "lat": -0.168079,
+      "lon": 36.135904,
+      "width": 4,
       "liaison": {
-        "key": "2013afa1",
-        "length": 188950,
-        "duration": 9600,
+        "key": "b0edbe8d",
+        "length": 188923,
+        "duration": 9598,
         "points": [
           [
             -1.495192,
@@ -7982,18 +7992,30 @@
             36.135787
           ],
           [
-            -0.168134,
-            36.135978
-          ],
-          [
-            -0.168273,
-            36.136029
+            -0.16808,
+            36.135899
           ]
         ]
       }
     },
     {
-      "type": "refuel",
+      "type": "service",
+      "services": [
+        "repair",
+        "fuel",
+        "tyres"
+      ],
+      "remote": true,
+      "id": "rsz",
+      "lat": -0.168272,
+      "lon": 36.136033,
+      "width": 10
+    },
+    {
+      "type": "service",
+      "services": [
+        "fuel"
+      ],
       "id": "fuel-2",
       "lat": -0.168672,
       "lon": 36.136174,
@@ -8001,7 +8023,10 @@
       "heading": 342
     },
     {
-      "type": "tyreFitting",
+      "type": "service",
+      "services": [
+        "tyres"
+      ],
       "id": "tyres-2",
       "lat": -0.168587,
       "lon": 36.136014,
@@ -8014,7 +8039,7 @@
     },
     {
       "stage": "kenya/wrc/marigat",
-      "startTime": "06:21",
+      "startTime": "06:26",
       "liaison": {
         "key": "3764b609",
         "length": 122371,
